@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+
+# Drum trainer runtime artifacts
+*.log
+drum_session_*.csv
